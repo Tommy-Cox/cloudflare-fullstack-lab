@@ -33,7 +33,7 @@ flowchart LR
 
 Each lesson ends with a git tag (`lesson-01`, `lesson-02`, …), so you can browse the code as it stood at any step. My notes for each lesson, mistakes included, are in [`docs/lessons/`](docs/lessons/).
 
-- [ ] [01: Workers basics and Wrangler](docs/curriculum/01-workers-basics.md)
+- [X] [01: Workers basics and Wrangler](docs/curriculum/01-workers-basics.md)
 - [ ] [02: Routing, JSON APIs, validation, error handling](docs/curriculum/02-routing-and-apis.md)
 - [ ] [03: D1: schema, migrations, queries](docs/curriculum/03-d1-database.md)
 - [ ] [04: R2: image upload and serving](docs/curriculum/04-r2-storage.md)
