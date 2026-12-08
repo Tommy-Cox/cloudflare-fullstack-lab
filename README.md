@@ -33,22 +33,22 @@ flowchart LR
 
 Each lesson ends with a git tag (`lesson-01`, `lesson-02`, …), so you can browse the code as it stood at any step. My notes for each lesson, mistakes included, are in [`docs/lessons/`](docs/lessons/).
 
-- [ ] 01: Workers basics and Wrangler
-- [ ] 02: Routing, JSON APIs, validation, error handling
-- [ ] 03: D1: schema, migrations, queries
-- [ ] 04: R2: image upload and serving
-- [ ] 05: Frontend: static assets and the send UI
-- [ ] 06: Testing with Vitest
-- [ ] 07: Custom domains and DNS
-- [ ] 08: Auth: passkeys, sessions, allow list, rate limiting
-- [ ] 09: Cloudflare Access vs Turnstile
-- [ ] 10: Device tokens for displays
-- [ ] 11: CI/CD with GitHub Actions
-- [ ] 12: Observability and cron jobs
-- [ ] 13: Terraform for the Cloudflare resources
-- [ ] 14: (Later) Microcontroller firmware pulling notes over LTE-M
+- [ ] [01: Workers basics and Wrangler](docs/curriculum/01-workers-basics.md)
+- [ ] [02: Routing, JSON APIs, validation, error handling](docs/curriculum/02-routing-and-apis.md)
+- [ ] [03: D1: schema, migrations, queries](docs/curriculum/03-d1-database.md)
+- [ ] [04: R2: image upload and serving](docs/curriculum/04-r2-storage.md)
+- [ ] [05: Frontend: static assets and the send UI](docs/curriculum/05-frontend.md)
+- [ ] [06: Testing with Vitest](docs/curriculum/06-testing.md)
+- [ ] [07: Custom domains and DNS](docs/curriculum/07-domains-and-dns.md)
+- [ ] [08: Auth: passkeys, sessions, allow list, rate limiting](docs/curriculum/08-auth-passkeys.md)
+- [ ] [09: Cloudflare Access vs Turnstile](docs/curriculum/09-access-and-turnstile.md)
+- [ ] [10: Device tokens for displays](docs/curriculum/10-device-tokens.md)
+- [ ] [11: CI/CD with GitHub Actions](docs/curriculum/11-ci-cd.md)
+- [ ] [12: Observability and cron jobs](docs/curriculum/12-observability-and-cron.md)
+- [ ] [13: Terraform for the Cloudflare resources](docs/curriculum/13-terraform.md)
+- [ ] [14: (Later) Microcontroller firmware pulling notes over LTE-M](docs/curriculum/14-firmware.md)
 
-See [`docs/ROADMAP.md`](docs/ROADMAP.md) for what each lesson covers and [`docs/SPEC.md`](docs/SPEC.md) for what the finished app does.
+Each lesson links to a detailed plan in [`docs/curriculum/`](docs/curriculum/) with steps, milestones and a "done when" checklist. See [`docs/ROADMAP.md`](docs/ROADMAP.md) for the overview and [`docs/SPEC.md`](docs/SPEC.md) for what the finished app does.
 
 ## Run it locally
 

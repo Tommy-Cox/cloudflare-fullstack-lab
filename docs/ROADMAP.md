@@ -4,6 +4,8 @@ Each lesson follows the same loop: **learn the concept → write the minimal ver
 
 "Done when" is the checklist I have to meet before moving on.
 
+The step-by-step plan for each lesson is in [`docs/curriculum/`](curriculum/). My own notes go in [`docs/lessons/`](lessons/).
+
 ---
 
 ## 01: Workers basics and Wrangler
