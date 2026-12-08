@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Wrangler's local state: simulated D1/R2 data, build cache
+.wrangler/
+
+# Local secrets (keep the example file tracked)
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.env
+.env.*
+
+# Build output and logs
+dist/
+*.log
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
