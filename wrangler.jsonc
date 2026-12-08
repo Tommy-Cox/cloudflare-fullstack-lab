@@ -1,0 +1,7 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cloudflare-fullstack-lab",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "vars": { "GREETING": "Hello from the edge!" }
+}
